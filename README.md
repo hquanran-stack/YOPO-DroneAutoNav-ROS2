@@ -1,6 +1,14 @@
 # Office 无人机跟踪仿真
 
-> **恢复模型**　此仓库只保存源码、配置和模型校验清单。运行对应功能前，请从本地备份恢复 `tools/office-drone-yolo.onnx`、`tools/office-yopo.onnx`，在仓库根目录运行 `sha256sum -c MODELS.sha256` 核对版本。检测器权重需单独准备。预训练策略的导出方法见下文。仿真记录只描述当时的配置，日志未提交。
+## Office 场景中的目标跟踪
+
+[![YOPO 局部轨迹、RGB-D 测距与点云建图预览](docs/demos/yopo.webp)](docs/demos/yopo.mp4)
+
+[查看或下载 MP4 · 27 秒](docs/demos/yopo.mp4)
+
+2026 年 12 月 9 日的两段 Gazebo 录屏。先看追踪机靠近方门时如何调整位置，再观察 YOPO 局部规划过程中目标在相机视野内的变化。左上角为 RGB-D 检测和测距，右上角为 Gazebo 视角，下方为同一时刻的代价地图和融合点云。视频展示仿真过程，未测量 Jetson 板端推理性能。
+
+> **恢复模型**　此仓库保存源码、配置、演示视频和模型校验清单。运行对应功能前，请从本地备份恢复 `tools/office-drone-yolo.onnx`、`tools/office-yopo.onnx`，在仓库根目录运行 `sha256sum -c MODELS.sha256` 核对版本。检测器权重需单独准备。预训练策略的导出方法见下文。仿真记录只描述当时的配置，日志未提交。
 
 仿真模型与部分启动代码基于 [slam-autonav-console](https://github.com/Leonhart999/slam-autonav-console)。第三方组件保留各目录的原许可和作者信息。
 
